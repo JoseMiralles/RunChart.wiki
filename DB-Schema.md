@@ -33,6 +33,28 @@ I'm not sure if I should store the runs as an array of geolocations (x,y coordin
 |----------------|--------------|-------------------------------|
 | `id`           | integer      | required, primary key, unique |
 | `commenter_id` | integer      | required, foreign key         |
+| `run_id`       | integer      | required, foreign key         |
 | `body`         | string       | required, indexed             |
 | `created_at`   | datetime     | required                      |
 | `updated_at`   | datetime     | required                      |
+
+## Cheers (Join)
+
+| **name**     | **datatype** | **details**                   |
+|--------------|--------------|-------------------------------|
+| `id`         | integer      | required, primary key, unique |
+| `cheerer_id` | integer      | required, foreign key         |
+| `run_id`     | integer      | required, foreign key         |
+| `created_at` | datetime     | required                      |
+| `updated_at` | datetime     | required                      |
+
+## Friendships (Join)
+
+| **name**     | **datatype** | **details**                   |
+|--------------|--------------|-------------------------------|
+| `id`         | integer      | required, primary key, unique |
+| `user1_id`   | integer      | required, foreign key         |
+| `user2_id`   | integer      | required, foreign key         |
+| `accepted`   | bool         | required                      |
+| `created_at` | datetime     | required                      |
+| `updated_at` | datetime     | required                      |
