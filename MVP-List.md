@@ -19,13 +19,13 @@ This is a run tracking application. A map shows the user's path, pace, time, and
 * Users can send friend requests.
 * Accepted requests are treated as friendships. 
 
-## 4. Homepage / Feed / Dasboard (2 days)
+## 5. Homepage / Feed / Dasboard (2 days)
 * The homepage displays friends activity, such as:
     * Most recent runs.
     * Any cheers or comments in chronological order.
 * A "Begin Run" button at the bottom of the screen.
 
-## 5. Run tracking with live mapping and metrics (2+ days)
+## 6. Run tracking with live mapping and metrics (2+ days)
 * A map highlights the user's path so far.
 * A timer shows the total time.
 * The total miles are shown in the screen.
@@ -34,5 +34,5 @@ This is a run tracking application. A map shows the user's path, pace, time, and
     * Button needs to be press and held for 3 seconds to end the run.
     * Ending the run saves it to the DB, and then shows a summary of the run.
 
-## 6. Comments and cheers on runs (1 day)
+## 7. Comments and cheers on runs (1 day)
 * Users should be able to comment, and cheer on other user's runs.
