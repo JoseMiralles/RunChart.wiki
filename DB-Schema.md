@@ -26,3 +26,13 @@ I'm not sure if I should store the runs as an array of geolocations (x,y coordin
 | `time`       | float             | required                      |
 | `created_at` | datetime          | required                      |
 | `updated_at` | datetime          | required                      |
+
+## Comments
+
+| **name**       | **datatype** | **details**                   |
+|----------------|--------------|-------------------------------|
+| `id`           | integer      | required, primary key, unique |
+| `commenter_id` | integer      | required, foreign key         |
+| `body`         | string       | required, indexed             |
+| `created_at`   | datetime     | required                      |
+| `updated_at`   | datetime     | required                      |
