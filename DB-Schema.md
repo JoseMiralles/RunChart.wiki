@@ -12,3 +12,17 @@
 | `session_token`   | string       | required, indexed, unique     |
 | `created_at`      | datetime     | required                      |
 | `updated_at`      | datetime     | required                      |
+
+## Runs
+I'm not sure if I should store the runs as an array of geolocations (x,y coordinates) in the Runs table directly.
+
+| **name**     | **datatype**      | **details**                   |
+|--------------|-------------------|-------------------------------|
+| `id`         | integer           | required, primary key, unique |
+| `runner_id`  | integer           | required, foreign key         |
+| `location`   | string            | required, indexed             |
+| `run`        | geolocation[ ] ???| required                      |
+| `miles`      | float             | required                      |
+| `time`       | float             | required                      |
+| `created_at` | datetime          | required                      |
+| `updated_at` | datetime          | required                      |
