@@ -1,0 +1,21 @@
+- `/`
+    - Home
+        - FriendsFeed
+            - FriendActivityItem
+        - RunsSummary
+            - RunItem
+            - StartRunButton
+
+- `/login`
+    - Sessionform
+- `/signup`
+    - Sessionform
+
+- `/run`
+   - Run
+        - RunMap
+        - RunMetrics
+        - RunStopButton
+- `/users/:userId`
+    - ProfileComponent
+            - AddFriendButton
