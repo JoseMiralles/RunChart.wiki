@@ -26,6 +26,11 @@
             },
         },
 
+        friendships: {
+            1: [21, 4, ...],
+            21: [4, 2, ...]
+        }
+
         comments: {
             34: {
                 id: 34,
@@ -50,12 +55,12 @@
 
     ui: {
         loading: false,
-        modal: false
+        modal: SAVE_RUN // required from modal_flags.js
     },
 
     errors: {
         login: ["Invalid credentials!"],
-        runView: ["You cannot cheer your own run."]
+        createRoute: ["You need to give your route a name!"]
     }
 
 }
