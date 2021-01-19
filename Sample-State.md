@@ -14,15 +14,12 @@
             }
         },
 
-        runs: {
+        routes: {
             1: {
                 id: 1,
-                run: [ [2131412,12312412], [12312312, 123123123], [123123123, 123123123] ],
+                route: "serialized string",
                 created: new Date(),
-                time: 10800,
-                miles: 3.4,
-                runner_id: 1,
-                location: "Phoenix, AZ"
+                creator_id: 1,
             },
         },
 
@@ -36,7 +33,7 @@
                 id: 34,
                 body: "Nice route.",
                 commenter_id: 21,
-                run_id: 2,
+                route_id: 2,
                 created_at: new Date()
             }
         },
@@ -45,7 +42,7 @@
             56: {
                 id: 56,
                 cheerer_id: 21,
-                run_id: 1 
+                route_id: 1 
             }
         }
         
