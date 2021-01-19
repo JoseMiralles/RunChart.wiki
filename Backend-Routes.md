@@ -10,12 +10,23 @@
 - `POST` `/api/session` - Logs in the user.
 - `DELETE` `/api/session` - Logs the user out.
 
-## `runs`
-- `GET` `/api/users/:id/runs` - Shows the runs for a specific user.
-- `GET` `/api/runs/:id` - shows a specific run.
-- `POST` `/api/runs` - Stores a run into the db.
+## `routes`
+- `GET` `/api/users/:id/routes` - Shows the routes for a specific user.
+- `GET` `/api/routes/:id` - shows a specific route.
+- `POST` `/api/routes` - Stores a route into the db.
+- `PATCH` `/api/routes/:id`
+- `DELETE` `/api/routes/:id`
+
+## `friendships`
+- `GET` `/api/users/:id/friends`
+- `POST` `/api/friendships/` - creates a friend request
+- `PATCH` `/api/friendships/:id` - used to accept friend requests.
+- `DELETE` `/api/friendships/:id` - denies or cancels a friend request by deleting it.
 
 ## `comments`
+- `GET` `/api/routes/:id/comments`
+- `GET` `/api/users/:id/comments`
+- `GET` `/api/routes/:id/comments`
 - `POST` `/api/comments` - Creates a comment.
 - `DELETE` `/api/comments/:id` - Deletes a comment.
 
