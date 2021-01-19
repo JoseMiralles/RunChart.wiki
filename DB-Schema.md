@@ -8,24 +8,38 @@
 |-------------------|--------------|-------------------------------|
 | `id`              | integer      | required, primary key, unique |
 | `username`        | string       | required, indexed, unique     |
+| `email`           | string       | required                      |
+| `first_name`      | string       | required                      |
+| `last_name`       | string       | required                      |
+| `username`        | string       | required, indexed, unique     |
 | `password_digest` | string       | required                      |
 | `session_token`   | string       | required, indexed, unique     |
 | `created_at`      | datetime     | required                      |
 | `updated_at`      | datetime     | required                      |
 
-## Runs
-I'm not sure if I should store the runs as an array of geolocations (x,y coordinates) in the Runs table directly.
-
+## Routes
+Using [Google's polyline encoding algorithm](https://developers.google.com/maps/documentation/javascript/geometry#Encoding)  to encode / decode routes into strings (thanks Daniel).
 | **name**     | **datatype**      | **details**                   |
 |--------------|-------------------|-------------------------------|
 | `id`         | integer           | required, primary key, unique |
-| `runner_id`  | integer           | required, foreign key         |
+| `creator_id` | integer           | required, foreign key         |
 | `location`   | string            | required, indexed             |
-| `run`        | geolocation[ ] ???| required                      |
-| `miles`      | float             | required                      |
-| `time`       | float             | required                      |
+| `route`      | string            | required                      |
 | `created_at` | datetime          | required                      |
 | `updated_at` | datetime          | required                      |
+
+## Friendships (Join)
+
+| **name**     | **datatype** | **details**                   |
+|--------------|--------------|-------------------------------|
+| `id`         | integer      | required, primary key, unique |
+| `user1_id`   | integer      | required, foreign key         |
+| `user2_id`   | integer      | required, foreign key         |
+| `accepted`   | bool         | required                      |
+| `created_at` | datetime     | required                      |
+| `updated_at` | datetime     | required                      |
+
+# Bonus stuff:
 
 ## Comments
 
@@ -45,16 +59,5 @@ I'm not sure if I should store the runs as an array of geolocations (x,y coordin
 | `id`         | integer      | required, primary key, unique |
 | `cheerer_id` | integer      | required, foreign key         |
 | `run_id`     | integer      | required, foreign key         |
-| `created_at` | datetime     | required                      |
-| `updated_at` | datetime     | required                      |
-
-## Friendships (Join)
-
-| **name**     | **datatype** | **details**                   |
-|--------------|--------------|-------------------------------|
-| `id`         | integer      | required, primary key, unique |
-| `user1_id`   | integer      | required, foreign key         |
-| `user2_id`   | integer      | required, foreign key         |
-| `accepted`   | bool         | required                      |
 | `created_at` | datetime     | required                      |
 | `updated_at` | datetime     | required                      |
