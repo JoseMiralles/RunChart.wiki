@@ -25,6 +25,8 @@ Using [Google's polyline encoding algorithm](https://developers.google.com/maps/
 | `creator_id` | integer           | required, foreign key         |
 | `name`       | string            | required                      |
 | `route`      | string            | required                      |
+| `lat`        | float             | required, indexed             |
+| `lng`        | float             | required, indexed             |
 | `created_at` | datetime          | required                      |
 | `updated_at` | datetime          | required                      |
 
