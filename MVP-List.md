@@ -19,12 +19,14 @@ This is a run tracking application. A map shows the user's path, pace, time, and
     * A "save" button that pops up a modal, where the route can be named and saved.
 * Total miles are displayed on the top.
 
-## 5. Route search (2 days)
+## 5. Route search / show / bookmark (2 days)
 * Search form:
     * Query for name, max miles, min miles.
     * The map itself works as a bounds/location filter.
     * Button to find the user's current location.
     * Buttons that move the map to destinations with seeded runs around.
+* Route show
+    * A bookmark button, which bookmarks the current route to a user.
 
 ## 6. Friends / User profiles (2 days)
 * User profile, which will show:
@@ -34,7 +36,6 @@ This is a run tracking application. A map shows the user's path, pace, time, and
     * Add friend button.
 * Friending, users can send and accept friend requests.
 
-## 7. Route show / Route bookmarks (2 days)
-* A show route where a route can be viewed.
-* A bookmark button, which bookmarks the current route to a user.
-    * User profile will now have a bookmarks section.
+## 7. Comments / cheers (2 days)
+* Users are able to comment on each other routs.
+* Routes can be cheered.
