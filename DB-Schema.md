@@ -23,7 +23,7 @@ Using [Google's polyline encoding algorithm](https://developers.google.com/maps/
 |--------------|-------------------|-------------------------------|
 | `id`         | integer           | required, primary key, unique |
 | `creator_id` | integer           | required, foreign key         |
-| `location`   | string            | required, indexed             |
+| `name`       | string            | required                      |
 | `route`      | string            | required                      |
 | `created_at` | datetime          | required                      |
 | `updated_at` | datetime          | required                      |
