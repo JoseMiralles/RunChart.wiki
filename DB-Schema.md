@@ -18,7 +18,7 @@
 | `updated_at`      | datetime     | required                      |
 
 ## Routes
-Using [Google's polyline encoding algorithm](https://developers.google.com/maps/documentation/javascript/geometry#Encoding)  to encode / decode routes into strings (thanks Daniel).
+Using [Google's polyline encoding algorithm](https://developers.google.com/maps/documentation/javascript/geometry#Encoding)  to encode / decode routes into strings.
 | **name**     | **datatype**      | **details**                   |
 |--------------|-------------------|-------------------------------|
 | `id`         | integer           | required, primary key, unique |
